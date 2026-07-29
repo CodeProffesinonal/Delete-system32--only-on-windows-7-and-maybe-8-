@@ -1,0 +1,1 @@
+This only works for windows7 and maybe 8 and it only deletes some parts of system 32 the python code is in the Delete Windows.zip i strongly would request you take this code and make it better such as making it usable on windows 11 and deleting the full system32 if you know how to edit it feel free to type it in the comments
